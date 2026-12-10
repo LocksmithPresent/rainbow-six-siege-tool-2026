@@ -1,0 +1,15 @@
+{
+  "build": "x6xh-16b058",
+  "stack": [
+    "go",
+    "rust",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 888,
+  "rev": "7xs9-f97f"
+}
