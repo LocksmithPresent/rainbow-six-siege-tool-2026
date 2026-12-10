@@ -1,0 +1,8 @@
+# x6xh-16b058
+target/
+bin/
+vendor/
+*.exe
+.DS_Store
+*.lock.bak
+# nj7v-08d3
